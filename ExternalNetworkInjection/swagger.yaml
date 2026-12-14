@@ -1,52 +1,50 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    ExternalNetworkInjection: 
-      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/ExternalNetworkInjection/model.yaml#/ExternalNetworkInjection"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.EnergyCIM/ExternalNetworkInjection/swagger.yaml
 info:
-  description:  |
-    Adapted from CIM data models. This class represents external network and it is used for IEC 60909 calculations.
   title: ExternalNetworkInjection
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - ExternalNetworkInjection
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/ExternalNetworkInjection/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/ExternalNetworkInjection/examples/example-normalized.jsonld"
+  description: Adapted from CIM data models. This class represents external network and it is used for IEC 60909 calculations.
+  version: 0.0.1
+externalDocs:
+  description: ExternalNetworkInjection data model
+  url: https://github.com/smart-data-models/dataModel.EnergyCIM/tree/master/ExternalNetworkInjection
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getExternalNetworkInjectionEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - ExternalNetworkInjection
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/ExternalNetworkInjection'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+components:
+  schemas:
+    ExternalNetworkInjection:
+      $ref: https://smart-data-models.github.io/dataModel.EnergyCIM/ExternalNetworkInjection/model.yaml#/ExternalNetworkInjection

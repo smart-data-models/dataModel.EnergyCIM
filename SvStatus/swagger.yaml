@@ -1,0 +1,50 @@
+---
+# Copyleft (c) 2022 Contributors to Smart Data Models initiative
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.EnergyCIM/SvStatus/swagger.yaml
+info:
+  title: SvStatus
+  description: Adapted from CIM data models. State variable for status.
+  version: 0.0.1
+externalDocs:
+  description: SvStatus data model
+  url: https://github.com/smart-data-models/dataModel.EnergyCIM/tree/master/SvStatus
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getSvStatusEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - SvStatus
+      responses:
+        '200':
+          description: OK
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/SvStatus'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+components:
+  schemas:
+    SvStatus:
+      $ref: https://smart-data-models.github.io/dataModel.EnergyCIM/SvStatus/model.yaml#/SvStatus

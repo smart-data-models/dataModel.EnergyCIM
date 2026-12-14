@@ -1,52 +1,50 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    AsynchronousMachineTimeConstantReactance: 
-      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/AsynchronousMachineTimeConstantReactance/model.yaml#/AsynchronousMachineTimeConstantReactance"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.EnergyCIM/AsynchronousMachineTimeConstantReactance/swagger.yaml
 info:
-  description:  |
-    Adapted from CIM data models. The parameters used for models expressed in time constant reactance form include:
   title: AsynchronousMachineTimeConstantReactance
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - AsynchronousMachineTimeConstantReactance
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/AsynchronousMachineTimeConstantReactance/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/AsynchronousMachineTimeConstantReactance/examples/example-normalized.jsonld"
+  description: 'Adapted from CIM data models. The parameters used for models expressed in time constant reactance form include:'
+  version: 0.0.1
+externalDocs:
+  description: AsynchronousMachineTimeConstantReactance data model
+  url: https://github.com/smart-data-models/dataModel.EnergyCIM/tree/master/AsynchronousMachineTimeConstantReactance
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getAsynchronousMachineTimeConstantReactanceEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - AsynchronousMachineTimeConstantReactance
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/AsynchronousMachineTimeConstantReactance'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+components:
+  schemas:
+    AsynchronousMachineTimeConstantReactance:
+      $ref: https://smart-data-models.github.io/dataModel.EnergyCIM/AsynchronousMachineTimeConstantReactance/model.yaml#/AsynchronousMachineTimeConstantReactance

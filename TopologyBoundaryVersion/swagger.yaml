@@ -1,52 +1,50 @@
 ---
-# Copyleft (c) 2021 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    TopologyBoundaryVersion: 
-      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/TopologyBoundaryVersion/model.yaml#/TopologyBoundaryVersion"
+# Copyleft (c) 2022 Contributors to Smart Data Models initiative
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.EnergyCIM/TopologyBoundaryVersion/swagger.yaml
 info:
-  description:  |
-    Adapted from CIM data models. Version details.
   title: TopologyBoundaryVersion
-  version: "1.0.0"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - TopologyBoundaryVersion
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/TopologyBoundaryVersion/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/TopologyBoundaryVersion/examples/example-normalized.jsonld"
+  description: Adapted from CIM data models. Version details.
+  version: 0.0.1
+externalDocs:
+  description: TopologyBoundaryVersion data model
+  url: https://github.com/smart-data-models/dataModel.EnergyCIM/tree/master/TopologyBoundaryVersion
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getTopologyBoundaryVersionEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - TopologyBoundaryVersion
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/TopologyBoundaryVersion'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+components:
+  schemas:
+    TopologyBoundaryVersion:
+      $ref: https://smart-data-models.github.io/dataModel.EnergyCIM/TopologyBoundaryVersion/model.yaml#/TopologyBoundaryVersion
