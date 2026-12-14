@@ -1,52 +1,50 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    OverexcLimX2: 
-      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/OverexcLimX2/model.yaml#/OverexcLimX2"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.EnergyCIM/OverexcLimX2/swagger.yaml
 info:
-  description:  |
-    Adapted from CIM data models. Field Voltage or Current overexcitation limiter designed to protect the generator field of an AC machine with automatic excitation control from overheating due to prolonged overexcitation.
   title: OverexcLimX2
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - OverexcLimX2
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/OverexcLimX2/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/OverexcLimX2/examples/example-normalized.jsonld"
+  description: Adapted from CIM data models. Field Voltage or Current overexcitation limiter designed to protect the generator field of an AC machine with automatic excitation control from overheating due to prolonged overexcitation.
+  version: 0.0.1
+externalDocs:
+  description: OverexcLimX2 data model
+  url: https://github.com/smart-data-models/dataModel.EnergyCIM/tree/master/OverexcLimX2
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getOverexcLimX2Entities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - OverexcLimX2
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/OverexcLimX2'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+components:
+  schemas:
+    OverexcLimX2:
+      $ref: https://smart-data-models.github.io/dataModel.EnergyCIM/OverexcLimX2/model.yaml#/OverexcLimX2

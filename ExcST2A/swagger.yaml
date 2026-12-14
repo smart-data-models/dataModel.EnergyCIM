@@ -1,52 +1,50 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    ExcST2A: 
-      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/ExcST2A/model.yaml#/ExcST2A"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.EnergyCIM/ExcST2A/swagger.yaml
 info:
-  description:  |
-    Adapted from CIM data models. Modified IEEE ST2A static excitation system - another lead-lag block added to match  the model defined by WECC.
   title: ExcST2A
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - ExcST2A
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/ExcST2A/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/ExcST2A/examples/example-normalized.jsonld"
+  description: Adapted from CIM data models. Modified IEEE ST2A static excitation system - another lead-lag block added to match  the model defined by WECC.
+  version: 0.0.1
+externalDocs:
+  description: ExcST2A data model
+  url: https://github.com/smart-data-models/dataModel.EnergyCIM/tree/master/ExcST2A
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getExcST2AEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - ExcST2A
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/ExcST2A'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+components:
+  schemas:
+    ExcST2A:
+      $ref: https://smart-data-models.github.io/dataModel.EnergyCIM/ExcST2A/model.yaml#/ExcST2A

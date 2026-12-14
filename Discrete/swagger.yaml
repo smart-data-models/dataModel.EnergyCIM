@@ -1,52 +1,50 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    Discrete: 
-      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/Discrete/model.yaml#/Discrete"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.EnergyCIM/Discrete/swagger.yaml
 info:
-  description:  |
-    Adapted from CIM data models. Discrete represents a discrete Measurement, i.e. a Measurement representing discrete values, e.g. a Breaker position.
   title: Discrete
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - Discrete
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/Discrete/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.EnergyCIM/Discrete/examples/example-normalized.jsonld"
+  description: Adapted from CIM data models. Discrete represents a discrete Measurement, i.e. a Measurement representing discrete values, e.g. a Breaker position.
+  version: 0.0.1
+externalDocs:
+  description: Discrete data model
+  url: https://github.com/smart-data-models/dataModel.EnergyCIM/tree/master/Discrete
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getDiscreteEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - Discrete
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/Discrete'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+components:
+  schemas:
+    Discrete:
+      $ref: https://smart-data-models.github.io/dataModel.EnergyCIM/Discrete/model.yaml#/Discrete

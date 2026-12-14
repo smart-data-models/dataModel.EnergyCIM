@@ -7,7 +7,7 @@ Version: 0.0.1
 Adapted from CIM data models. Parent class supporting relationships to wind turbines Type 3 and 4 and wind plant including their control models.
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.EnergyCIM/WindTurbineType3or4Dynamics/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.EnergyCIM/WindTurbineType3or4Dynamics/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.EnergyCIM/blob/master/WindTurbineType3or4Dynamics/doc/spec.md)
 

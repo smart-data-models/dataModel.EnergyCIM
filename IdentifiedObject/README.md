@@ -7,7 +7,7 @@ Version: 0.1.0
 Adapted from CIM data models. This is a root class to provide common identification for all classes needing identification and naming attributes.
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.EnergyCIM/IdentifiedObject/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.EnergyCIM/IdentifiedObject/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.EnergyCIM/blob/master/IdentifiedObject/doc/spec.md)
 

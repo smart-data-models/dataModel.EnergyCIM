@@ -7,6 +7,8 @@ Version: 0.0.1
 Adapted from CIM data models. State variable for status.
 ### Specification
 
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.EnergyCIM/SvStatus/swagger.yaml)
+
 Link to the [specification](https://github.com/smart-data-models/dataModel.EnergyCIM/blob/master/SvStatus/doc/spec.md)
 
 Enlace a la [Especificación en español](https://github.com/smart-data-models/dataModel.EnergyCIM/blob/master/SvStatus/doc/spec_ES.md)

@@ -7,7 +7,7 @@ Version: 0.0.1
 Adapted from CIM data models. A pre-established pattern over time for a tap step.
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.EnergyCIM/TapSchedule/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.EnergyCIM/TapSchedule/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.EnergyCIM/blob/master/TapSchedule/doc/spec.md)
 
