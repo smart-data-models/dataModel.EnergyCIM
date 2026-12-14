@@ -7,7 +7,7 @@ Version: 0.0.1
 Adapted from CIM data models. Combination of conducting material with consistent electrical characteristics, building a single electrical system, used to carry current between points in the power system.
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.EnergyCIM/Conductor/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.EnergyCIM/Conductor/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.EnergyCIM/blob/master/Conductor/doc/spec.md)
 

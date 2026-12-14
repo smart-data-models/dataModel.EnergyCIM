@@ -7,7 +7,7 @@ Version: 0.0.1
 Adapted from CIM data models. The class represents equivalent objects that are the result of a network reduction. The class is the base for equivalent objects of different types.
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.EnergyCIM/EquivalentEquipment/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.EnergyCIM/EquivalentEquipment/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.EnergyCIM/blob/master/EquivalentEquipment/doc/spec.md)
 

@@ -7,7 +7,7 @@ Version: 0.0.1
 Adapted from CIM data models. The class models a look up table for the purpose of wind standard models.
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.EnergyCIM/WindDynamicsLookupTable/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.EnergyCIM/WindDynamicsLookupTable/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.EnergyCIM/blob/master/WindDynamicsLookupTable/doc/spec.md)
 
